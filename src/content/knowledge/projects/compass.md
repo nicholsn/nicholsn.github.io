@@ -1,5 +1,5 @@
 ---
-type: Document
+type: Project
 title: COMPASS — Target Discovery & Validation Platform
 description: >-
   A data platform at Maze Therapeutics for target discovery and validation,

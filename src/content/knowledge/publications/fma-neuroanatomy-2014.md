@@ -1,5 +1,5 @@
 ---
-type: Reference
+type: Publication
 title: Neuroanatomical domain of the foundational model of anatomy ontology
 description: Extends the Foundational Model of Anatomy with a neuroanatomical domain for brain connectivity.
 doi: 10.1186/2041-1480-5-1

@@ -1,5 +1,5 @@
 ---
-type: Organization
+type: SiteOrganization
 title: Exthymic
 name: Exthymic
 description: >-

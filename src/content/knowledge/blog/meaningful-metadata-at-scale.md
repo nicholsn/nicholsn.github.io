@@ -1,4 +1,5 @@
 ---
+type: Post
 title: "Meaningful Metadata at Scale: Removing Barriers to Precision Medicine Research"
 date: 2018-08-09
 category: Talks

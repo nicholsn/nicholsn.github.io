@@ -1,4 +1,5 @@
 ---
+type: Post
 title: "NCANDA: A Framework Supporting Neuroimaging Data Integration and Analysis"
 date: 2015-08-25
 category: Talks

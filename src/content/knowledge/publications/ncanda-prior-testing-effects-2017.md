@@ -1,5 +1,5 @@
 ---
-type: Reference
+type: Publication
 title: Effects of prior testing lasting a full year in NCANDA adolescents
 description: Longitudinal analysis of practice effects on cognition in the NCANDA adolescent cohort.
 doi: 10.1016/j.dcn.2017.01.003

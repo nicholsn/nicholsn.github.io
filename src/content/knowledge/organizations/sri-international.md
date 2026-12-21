@@ -1,5 +1,5 @@
 ---
-type: Organization
+type: SiteOrganization
 title: SRI International
 name: SRI International — Center for Health Sciences
 description: >-

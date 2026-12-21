@@ -1,0 +1,11 @@
+[project]
+name = "nolan-nichols-site"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["lokf[build]==0.12.0"]
+
+[tool.uv]
+package = false
+
+[tool.lokf]
+schema = "schema/site.yaml"

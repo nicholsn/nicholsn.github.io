@@ -1,5 +1,5 @@
 ---
-type: Organization
+type: SiteOrganization
 title: Genentech
 name: Genentech (a member of the Roche Group)
 description: >-

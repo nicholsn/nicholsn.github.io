@@ -1,5 +1,5 @@
 ---
-type: Role
+type: SiteRole
 roleType: employment
 title: Principal Data Architect — Altos Labs
 roleName: Principal Data Architect

@@ -1,5 +1,5 @@
 ---
-type: Role
+type: SiteRole
 roleType: employment
 title: Clinical Data Manager — CCBR-Synarc
 roleName: Clinical Data Manager

@@ -1,5 +1,5 @@
 ---
-type: Document
+type: Project
 title: Neuroimaging Data Model (NIDM)
 description: >-
   An open data-exchange standard that uses semantic-web technology to describe

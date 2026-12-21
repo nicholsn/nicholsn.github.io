@@ -1,5 +1,5 @@
 ---
-type: Role
+type: SiteRole
 roleType: employment
 title: Research Assistant — Stanford University & SRI International
 roleName: Research Assistant

@@ -1,5 +1,5 @@
 ---
-type: Role
+type: SiteRole
 roleType: employment
 title: Postdoctoral Fellow — Stanford University & SRI International
 roleName: Postdoctoral Fellow

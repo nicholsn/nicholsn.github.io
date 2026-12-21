@@ -1,5 +1,5 @@
 ---
-type: Document
+type: Project
 title: National Consortium on Alcohol and Neurodevelopment in Adolescence (NCANDA)
 description: >-
   A multi-site longitudinal study of adolescent brain development and substance

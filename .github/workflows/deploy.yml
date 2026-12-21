@@ -24,6 +24,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: '3.12'
+      - run: uv sync --locked
+      - run: uv run --no-sync lokf validate src/content/knowledge --strict --check-ids --check-refs --check-resources
       - uses: withastro/action@v6 # installs deps, runs `astro build`, uploads the Pages artifact
 
   deploy:

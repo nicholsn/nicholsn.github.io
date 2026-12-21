@@ -6,10 +6,8 @@ import {
 } from '../lib/lokf';
 
 export async function getStaticPaths() {
-  const all = await getCollection('knowledge');
-  return all
-    .filter((e) => e.data.type !== 'KnowledgeBundle')
-    .map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+  const concepts = await getCollection('knowledge');
+  return concepts.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 }
 
 const { entry } = Astro.props;

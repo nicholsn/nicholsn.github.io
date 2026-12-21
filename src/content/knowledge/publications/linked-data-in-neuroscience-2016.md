@@ -1,5 +1,5 @@
 ---
-type: Reference
+type: Publication
 title: "Linked Data in Neuroscience: Applications, Benefits, and Challenges"
 description: A survey of Linked Data methods applied to neuroscience data and their trade-offs.
 doi: 10.1101/053934

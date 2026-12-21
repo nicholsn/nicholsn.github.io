@@ -1,5 +1,5 @@
 ---
-type: Reference
+type: Publication
 title: >-
   The brain imaging data structure, a format for organizing and describing
   outputs of neuroimaging experiments

@@ -1,5 +1,5 @@
 ---
-type: Organization
+type: SiteOrganization
 title: Lewis & Clark College
 name: Lewis & Clark College
 description: >-

@@ -1,5 +1,5 @@
 ---
-type: Reference
+type: Publication
 title: >-
   A formalization of one of the main claims of "ALS-implicated protein TDP-43…"
 description: A formal, machine-checkable representation of a central claim in ALS/TDP-43 research.

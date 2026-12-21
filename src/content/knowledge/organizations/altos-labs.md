@@ -1,5 +1,5 @@
 ---
-type: Organization
+type: SiteOrganization
 title: Altos Labs
 name: Altos Labs
 description: >-

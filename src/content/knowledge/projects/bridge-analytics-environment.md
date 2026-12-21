@@ -1,5 +1,5 @@
 ---
-type: Document
+type: Project
 title: Bridge Analytics Environment (BAE)
 description: >-
   A shared data and analysis platform supporting open, collaborative research

@@ -1,4 +1,5 @@
 ---
+type: Post
 title: "Reproducibility in Human Cognitive Neuroimaging"
 date: 2014-12-08
 category: Talks

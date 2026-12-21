@@ -1,5 +1,5 @@
 ---
-type: Role
+type: SiteRole
 roleType: employment
 title: Associate Director — Maze Therapeutics
 roleName: Associate Director, Platform Engineering

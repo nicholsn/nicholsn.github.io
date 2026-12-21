@@ -1,5 +1,5 @@
 ---
-type: Role
+type: SiteRole
 roleType: employment
 title: Data Analyst — Herbert and Louis, LLC
 roleName: Data Analyst

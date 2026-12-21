@@ -1,4 +1,5 @@
 ---
+type: Post
 title: "Implementing Semantics-Driven Data Exchange in Brain Science: The NCANDA Case Study"
 date: 2016-03-05
 category: Talks

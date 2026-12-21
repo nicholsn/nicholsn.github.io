@@ -1,5 +1,5 @@
 ---
-type: Organization
+type: SiteOrganization
 title: CCBR-Synarc
 name: CCBR-Synarc
 description: >-

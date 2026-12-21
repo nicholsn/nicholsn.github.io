@@ -1,4 +1,5 @@
 ---
+type: Post
 title: "Focus on the Evidence: A Knowledge Graph Approach to Profiling Drug Targets"
 date: 2020-10-15
 category: Talks

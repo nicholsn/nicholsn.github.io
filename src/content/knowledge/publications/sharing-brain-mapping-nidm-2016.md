@@ -1,5 +1,5 @@
 ---
-type: Reference
+type: Publication
 title: Sharing brain mapping statistical results with the neuroimaging data model
 description: Uses NIDM to make brain-mapping statistical results structured, shareable, and reproducible.
 doi: 10.1038/sdata.2016.102

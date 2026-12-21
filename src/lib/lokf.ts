@@ -28,11 +28,10 @@ export const iriOf = (e: Concept) => BASE + e.id;
 export const hrefOf = (e: Concept) => '/' + e.id;
 
 export async function loadBundle() {
-  const all = await getCollection('knowledge');
-  const concepts = all.filter((e) => e.data.type !== 'KnowledgeBundle');
+  const concepts = await getCollection('knowledge');
   const byIri = new Map<string, Concept>();
   for (const e of concepts) byIri.set(iriOf(e), e);
-  return { all, concepts, byIri };
+  return { concepts, byIri };
 }
 
 const nameOf = (e?: Concept) => (e?.data as any)?.name ?? e?.data.title;

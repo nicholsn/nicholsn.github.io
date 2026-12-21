@@ -1,5 +1,5 @@
 ---
-type: Reference
+type: Publication
 title: A Semantic Cross-Species Derived Data Management Application
 description: A semantic application for managing derived data across species in translational research.
 doi: 10.5334/dsj-2017-045
