@@ -1,5 +1,5 @@
 ---
-type: Organization
+type: SiteOrganization
 title: Stanford University
 name: Stanford University School of Medicine
 description: >-

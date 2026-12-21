@@ -1,5 +1,5 @@
 ---
-type: Document
+type: Project
 title: "LOKF — Linked Open Knowledge Format"
 description: >-
   A semantic profile of Google's Open Knowledge Format that turns a directory of

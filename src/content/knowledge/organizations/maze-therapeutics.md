@@ -1,5 +1,5 @@
 ---
-type: Organization
+type: SiteOrganization
 title: Maze Therapeutics
 name: Maze Therapeutics
 description: >-

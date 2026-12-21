@@ -1,5 +1,5 @@
 ---
-type: Reference
+type: Publication
 title: >-
   Harmonizing DTI measurements across scanners to examine the development of
   white matter in adolescence

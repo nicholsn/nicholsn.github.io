@@ -1,5 +1,5 @@
 ---
-type: Document
+type: Project
 title: "GREX: Meaningful Metadata at Scale"
 description: >-
   A system for recording, tracking, storing, finding, and retrieving

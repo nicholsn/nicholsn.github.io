@@ -1,5 +1,5 @@
 ---
-type: Reference
+type: Publication
 title: >-
   N-CANDA data integration: anatomy of an asynchronous infrastructure for
   multi-site, multi-instrument longitudinal data capture

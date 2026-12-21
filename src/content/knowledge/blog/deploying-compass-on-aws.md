@@ -1,4 +1,5 @@
 ---
+type: Post
 title: "Deploying Maze's COMPASS Platform on AWS"
 date: 2021-09-15
 category: Talks

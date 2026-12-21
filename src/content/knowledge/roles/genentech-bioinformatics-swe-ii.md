@@ -1,5 +1,5 @@
 ---
-type: Role
+type: SiteRole
 roleType: employment
 title: Bioinformatics Software Engineer II — Genentech
 roleName: Bioinformatics Software Engineer II

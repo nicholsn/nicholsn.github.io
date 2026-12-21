@@ -1,5 +1,5 @@
 ---
-type: Reference
+type: Publication
 title: >-
   The National Consortium on Alcohol and Neurodevelopment in Adolescence
   (NCANDA): A Multisite Study of Adolescent Development and Substance Use

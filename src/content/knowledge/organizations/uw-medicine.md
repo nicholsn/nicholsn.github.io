@@ -1,5 +1,5 @@
 ---
-type: Organization
+type: SiteOrganization
 title: University of Washington
 name: University of Washington School of Medicine
 description: >-

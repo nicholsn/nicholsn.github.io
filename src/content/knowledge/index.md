@@ -1,16 +1,14 @@
 ---
-type: KnowledgeBundle
 title: Nolan Nichols — Knowledge Bundle
 description: >-
-  The career, publications, and projects of Nolan Nichols, authored as a LOKF
+  The career, publications, projects, and writing of Nolan Nichols, authored as a LOKF
   bundle — markdown concept files that are simultaneously a website and a
   queryable knowledge graph.
-lokf_version: "0.1"
-okf_version: "0.1"
+lokf_version: "0.3"
+okf_version: "0.3"
 base_iri: https://www.nolan-nichols.com/
-context: https://raw.githubusercontent.com/nicholsn/lokf/main/lokf.context.jsonld
+context: https://raw.githubusercontent.com/nicholsn/lokf/v0.12.0/lokf.context.jsonld
 license: https://creativecommons.org/licenses/by/4.0/
-timestamp: 2026-07-03
 ---
 
 # People

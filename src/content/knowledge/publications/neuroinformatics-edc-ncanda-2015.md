@@ -1,5 +1,5 @@
 ---
-type: Reference
+type: Publication
 title: >-
   Neuroinformatics Software Applications Supporting Electronic Data Capture,
   Management, and Sharing for the NCANDA Project

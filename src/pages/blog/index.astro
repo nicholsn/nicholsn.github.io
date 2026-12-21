@@ -14,7 +14,7 @@ const posts = (await getCollection('blog'))
       <li>
         <a href={`/blog/${p.id}`}>{p.data.title}</a>
         <div class="when">
-          {p.data.date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+          {p.data.date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}
           {p.data.category ? ` · ${p.data.category}` : ''}
         </div>
         {p.data.description && <p class="meta">{p.data.description}</p>}

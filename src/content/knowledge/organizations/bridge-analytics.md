@@ -1,5 +1,5 @@
 ---
-type: Organization
+type: SiteOrganization
 title: Bridge Analytics
 name: Bridge Analytics
 description: >-

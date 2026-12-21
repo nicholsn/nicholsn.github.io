@@ -1,4 +1,5 @@
 ---
+type: Post
 title: "Maze's COMPASS Platform: A Data Fabric for Drug Discovery and Development"
 date: 2022-10-26
 category: Talks

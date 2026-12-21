@@ -1,5 +1,5 @@
 ---
-type: Role
+type: SiteRole
 title: Head of Platform — Bridge Analytics
 roleName: Head of Platform
 startDate: 2026-02

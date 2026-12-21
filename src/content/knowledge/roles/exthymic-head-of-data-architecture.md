@@ -1,5 +1,5 @@
 ---
-type: Role
+type: SiteRole
 roleType: employment
 title: Head of Data Architecture — Exthymic
 roleName: Head of Data Architecture

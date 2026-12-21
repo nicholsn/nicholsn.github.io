@@ -1,5 +1,5 @@
 ---
-type: Role
+type: SiteRole
 roleType: education
 title: Ph.D., Biomedical and Health Informatics — University of Washington
 roleName: Ph.D., Biomedical and Health Informatics

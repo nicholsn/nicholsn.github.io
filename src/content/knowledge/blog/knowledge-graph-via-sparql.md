@@ -1,4 +1,5 @@
 ---
+type: Post
 title: "RDFizing Results from the Google Knowledge Graph API"
 date: 2016-01-12
 category: "Semantic Web"

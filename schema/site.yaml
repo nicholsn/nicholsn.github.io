@@ -1,0 +1,79 @@
+id: https://www.nolan-nichols.com/schema
+name: nolan-nichols-site
+prefixes:
+  site: https://www.nolan-nichols.com/schema/
+  schema: http://schema.org/
+default_prefix: site
+default_range: string
+imports:
+  # Unmodified schema from the lokf 0.12.0 release (CC BY 4.0).
+  - lokf
+
+classes:
+  SitePerson:
+    is_a: Person
+    class_uri: schema:Person
+    slots: [headline, github, linkedin, orcid, image, location]
+  SiteOrganization:
+    is_a: Organization
+    class_uri: schema:Organization
+    slots: [url, location]
+  SiteRole:
+    is_a: Role
+    class_uri: schema:OrganizationRole
+    slots: [roleType, location, featured]
+  Project:
+    is_a: Document
+    slots: [featured]
+  Publication:
+    is_a: Reference
+    class_uri: schema:ScholarlyArticle
+    slots: [doi, venue, year, authors]
+  Post:
+    is_a: Document
+    class_uri: schema:BlogPosting
+    slots: [updated, category, draft, venue]
+    attributes:
+      date:
+        range: date
+        slot_uri: schema:datePublished
+        required: true
+
+slots:
+  headline:
+    slot_uri: schema:jobTitle
+  github:
+    range: uriorcurie
+  linkedin:
+    range: uriorcurie
+  orcid:
+    range: uriorcurie
+  image:
+    slot_uri: schema:image
+  location:
+    slot_uri: schema:location
+  roleType:
+    range: RoleType
+  featured:
+    range: boolean
+  doi:
+    slot_uri: schema:identifier
+  venue:
+    description: Publication venue or event where a talk was given.
+  year:
+    range: integer
+  authors:
+    multivalued: true
+  updated:
+    range: date
+    slot_uri: schema:dateModified
+  category:
+    slot_uri: schema:articleSection
+  draft:
+    range: boolean
+
+enums:
+  RoleType:
+    permissible_values:
+      employment:
+      education:

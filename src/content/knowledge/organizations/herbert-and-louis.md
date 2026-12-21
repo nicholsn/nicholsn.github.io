@@ -1,5 +1,5 @@
 ---
-type: Organization
+type: SiteOrganization
 title: Herbert and Louis, LLC
 name: Herbert and Louis, LLC
 description: >-

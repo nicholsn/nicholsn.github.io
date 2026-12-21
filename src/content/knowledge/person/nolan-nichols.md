@@ -1,5 +1,5 @@
 ---
-type: Person
+type: SitePerson
 title: Nolan Nichols
 name: Nolan Nichols
 headline: Informatics Leader · Biotech Data · Knowledge Graphs

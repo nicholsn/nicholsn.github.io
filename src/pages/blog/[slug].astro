@@ -29,8 +29,9 @@ const jsonld = {
   <article>
     <h1>{d.title}</h1>
     <p class="meta">
-      {d.date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+      {d.date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}
       {d.category ? ` · ${d.category}` : ''}
+      {d.venue ? ` · ${d.venue}` : ''}
     </p>
     <Content />
   </article>

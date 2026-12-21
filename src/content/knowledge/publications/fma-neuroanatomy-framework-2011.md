@@ -1,5 +1,5 @@
 ---
-type: Reference
+type: Publication
 title: >-
   The foundational model of neuroanatomy ontology: an ontology framework to
   support the connectome and beyond

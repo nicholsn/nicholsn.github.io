@@ -1,5 +1,5 @@
 ---
-type: Role
+type: SiteRole
 roleType: education
 title: B.A., Psychology — Lewis & Clark College
 roleName: B.A., Psychology

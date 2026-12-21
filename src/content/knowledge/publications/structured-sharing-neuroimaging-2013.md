@@ -1,5 +1,5 @@
 ---
-type: Reference
+type: Publication
 title: >-
   Towards structured sharing of raw and derived neuroimaging data across
   existing resources

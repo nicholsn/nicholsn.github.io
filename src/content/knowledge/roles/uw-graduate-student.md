@@ -1,5 +1,5 @@
 ---
-type: Role
+type: SiteRole
 roleType: employment
 title: Graduate Research Assistant — University of Washington
 roleName: Graduate Research Assistant

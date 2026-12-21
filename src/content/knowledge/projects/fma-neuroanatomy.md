@@ -1,5 +1,5 @@
 ---
-type: Document
+type: Project
 title: Neuroanatomical Domain of the Foundational Model of Anatomy Ontology
 description: >-
   An extension of the Foundational Model of Anatomy (FMA) ontology to represent

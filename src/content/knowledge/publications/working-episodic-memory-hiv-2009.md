@@ -1,5 +1,5 @@
 ---
-type: Reference
+type: Publication
 title: >-
   Working and episodic memory in HIV infection, alcoholism, and their
   comorbidity: baseline and 1-year follow-up examinations

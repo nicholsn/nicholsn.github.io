@@ -1,4 +1,5 @@
 ---
+type: Post
 title: "Exploring RDFS Inference with Domain and Range"
 date: 2015-09-28
 category: "Semantic Web"

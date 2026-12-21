@@ -1,5 +1,5 @@
 ---
-type: Role
+type: SiteRole
 roleType: employment
 title: Senior Software Engineer — Maze Therapeutics
 roleName: Senior Software Engineer
